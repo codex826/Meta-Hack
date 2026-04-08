@@ -1,0 +1,8 @@
+gymnasium
+numpy
+fastapi
+uvicorn
+pydantic
+python-multipart
+openai
+requests
